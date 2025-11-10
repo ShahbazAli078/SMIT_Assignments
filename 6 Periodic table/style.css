@@ -1,0 +1,89 @@
+.container{
+    border: 2px solid black;
+    width: 1300px;
+    margin: 100px auto;
+}
+
+td{
+    border: 2px solid black;
+    width: 1200px;
+    height: 80px;
+    text-align: center;
+    font-size: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+.number{
+    border: none;
+    background-color: none;
+}
+
+.first-row , .second-row , .third-row, .eight-row, .nine-row, .ten-row, .Zero-row{
+   empty-cells: hide;
+}
+
+
+.sml-nube{
+    display: flex;
+    justify-self: center;
+    font-size: 10px;
+}
+
+.p{
+    font-size: 3px;
+}
+
+.num{
+    background-color: #17A79D;
+}
+
+.num2{
+    background-color: #F2C416;
+    color: white
+}
+
+.num3{
+    background-color:#E57D2F ;
+}
+
+.num4{
+    background-color: #1B83C3;
+}
+
+.num5{
+    background-color: #2A3D4F;
+}
+
+.num6{
+    background-color: #808C8C;
+}
+
+.num7{
+    background-color: #D6165B;
+}
+
+.num8{
+    background-color: #52A6CE;
+}
+.num9{
+    background-color: #9360A3;
+}
+
+
+.num10{
+    background-color: #E64C3D;
+}
+
+.num11{
+    background-color: #56BE4A;
+}
+
+p{
+    font-size: 15px;
+    color: white;
+}
+
+.topnum{
+    border: none;
+    font-size: 20px;
+}

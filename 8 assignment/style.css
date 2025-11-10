@@ -1,0 +1,199 @@
+.brand{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.dropdown-menu {
+    transition: all 0.3s ease;
+}
+
+.nav-link{
+    padding: 10px 40px !important;
+}
+
+.nav-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bi-calculator-fill{
+    font-size: 50px;
+}
+
+.navbar-brand{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-item{
+    border: 1px solid black;
+    margin-right: 15px;
+}
+
+.fa-house{
+    background-color: black;
+    color: white;
+}
+
+.home2div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-head{
+    border: 1px solid black;
+    margin-top: 250px;
+    padding: 15px 200px;
+    background: linear-gradient(45deg, #FEB901, #37DA91);
+    border-radius: 10px;
+    border: none;
+    border-left: 4px solid #2DDE98;
+    border-right: 4px solid #FFB900;
+
+}
+
+.home-head>p{
+    margin: 0px;
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+}
+
+.items{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.items>ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    border-bottom: 1px solid #DEE2E6;
+    margin: 40px 100px 20px 100px;
+    padding-bottom: 3px;
+}
+
+.items>ul>li{
+    border: 1px solid black;
+    padding: 10px 20px;
+    border-radius: 3px;
+    background-color: #FFE7AA;
+
+}
+.items>ul>li>a{
+    text-decoration: none;
+    color: #495057;
+    font-size: 18px;
+    /* font-weight: 500; */
+}
+
+.items>ul>li:hover{
+    background-color: #DEE2E6;
+    transition: 0.3s;
+}
+
+.item-icon{
+    font-size: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Default colors */
+.box1 {
+    background: #ff4757;
+}
+
+/* red */
+.box2 {
+    background: #1e90ff;
+}
+
+/* blue */
+.box3 {
+    background: #2ed573;
+}
+
+/* green */
+.box4 {
+    background: #ffa502;
+}
+
+/* orange */
+.box5 {
+    background: #a55eea;
+}
+
+/* purple */
+.box6 {
+    background: #70a1ff;
+}
+
+/* light blue */
+.box7 {
+    background: #ff6b81;
+}
+
+/* pink */
+
+/* Hover effect */
+.box:hover {
+    filter: brightness(0.85);
+    transform: scale(1.05);
+}
+
+/* When the link is clicked or focused */
+.box:active {
+    transform: scale(0.95);
+}
+
+/* When the page (link) has been visited */
+.box:visited {
+    filter: brightness(0.6);
+}
+
+/* Optional: highlight current page link */
+.box.active {
+    background: #222 !important;
+    color: #fff;
+}
